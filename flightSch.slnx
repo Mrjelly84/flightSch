@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../flightSchLib/flightSchLib.vbproj" Id="2cfc9b52-7693-4631-9580-50aae468b794" />
+  <Project Path="../UnitTestProject1/FlightschedulerTest.vbproj" Id="8ab3d016-88e5-459b-9c33-7778adbb0772" />
+  <Project Path="flightSch.vbproj" Id="6d99eb43-d3f3-4791-8afc-281f3aaa4660" />
+</Solution>
